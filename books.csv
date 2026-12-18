@@ -1,0 +1,12 @@
+
+book_id,title,author,category,year
+1,Python Programming,John Smith,Programming,2020
+2,Data Science,David Miller,Science,2021
+3,Machine Learning,Alice Brown,AI,2022
+4,Web Development,Robert Green,Programming,2019
+5,,Unknown,Science,2020
+6,Python Programming,John Smith,Programming,2020
+7,Database Systems,,Technology,2018
+8,Artificial Intelligence,James Wilson,AI,
+9,Cloud Computing,Sarah Lee,Technology,2023
+10,Data Analytics,David Miller,Science,2021

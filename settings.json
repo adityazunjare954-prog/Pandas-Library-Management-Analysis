@@ -1,0 +1,11 @@
+
+{
+    "books_file": "data/books.csv",
+    "borrow_file": "data/borrow_records.csv",
+    "report_directory": "reports",
+    "cleaned_books_file": "cleaned_books.csv",
+    "cleaned_borrow_file": "cleaned_borrow_records.csv",
+    "summary_file": "library_summary.json",
+    "category_report": "category_analysis.csv",
+    "top_books_report": "popular_books.csv"
+}
